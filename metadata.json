@@ -1,0 +1,6 @@
+{
+  "name": "Fenercik",
+  "description": "Tatlı ve kullanışlı mobil el feneri, ekran ışığı, flaş ve SOS uygulaması.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
