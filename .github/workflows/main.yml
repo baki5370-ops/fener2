@@ -51,4 +51,3 @@ jobs:
         with:
           name: fenercik-ios-ipa
           path: ios/App/build/fenercik-unsigned.ipa
-          fi 
